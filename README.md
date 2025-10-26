@@ -1,6 +1,6 @@
-# Linux Package CVE Scanner
+# REKSA-CVE
 
-Script Python untuk melakukan scanning vulnerability (CVE) terhadap packages yang terinstall di Linux dan menghasilkan laporan HTML yang komprehensif.
+Script Python untuk melakukan scanning vulnerability (CVE) terhadap packages yang terinstall di Linux dan menghasilkan laporan HTML simpel.
 
 ## 🚀 Fitur Utama
 
