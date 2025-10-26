@@ -21,9 +21,9 @@ Script Python untuk melakukan scanning vulnerability (CVE) terhadap packages yan
 
 1. Download script:
 ```bash
-wget https://raw.githubusercontent.com/your-repo/linux_cve_scanner.py
+wget https://raw.githubusercontent.com/diskominfojabar/reksa-cve/linux_cve_scanner.py
 # atau
-curl -O https://raw.githubusercontent.com/your-repo/linux_cve_scanner.py
+curl -O https://raw.githubusercontent.com/diskominfojabar/reksa-cve/linux_cve_scanner.py
 ```
 
 2. Buat executable:
